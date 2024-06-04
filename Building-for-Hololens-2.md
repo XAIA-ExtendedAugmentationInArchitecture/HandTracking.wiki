@@ -1,0 +1,1 @@
+This guide provides step-by-step instructions on how to build for HoloLens 2 using Visual Studio.
