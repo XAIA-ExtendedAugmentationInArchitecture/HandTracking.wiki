@@ -16,3 +16,4 @@ Welcome to the HandTracking wiki!
 
 > [Additional Resources](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2#additional-resources)
 
+#### [Troubleshooting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting)
