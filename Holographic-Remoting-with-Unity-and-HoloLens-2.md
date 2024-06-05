@@ -32,6 +32,9 @@ This guide provides step-by-step instructions on how to set up and use Holograph
    - Once connected, press `Play` in Unity to start the remoting session.
    - Your Unity scene should now stream to your HoloLens 2 device in real-time.
 
+### Testing 
+   - Print this [QR code](ReadMEfiles/qr_code.pdf). We recommend using the small size.
+
 ## Troubleshooting
 
 - **Connection Issues**: Ensure both your PC and HoloLens 2 are on the same Wi-Fi network.
