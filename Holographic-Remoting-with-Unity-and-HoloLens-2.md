@@ -1,6 +1,6 @@
 This guide provides step-by-step instructions on how to set up and use Holographic Remoting with Unity and HoloLens 2.
 
-NOTE: Holographic Remoting requires a Wi-Fi connection.
+**NOTE:** Holographic Remoting requires a Wi-Fi connection.
 
 ## On Hololens 2
 
@@ -11,16 +11,17 @@ NOTE: Holographic Remoting requires a Wi-Fi connection.
 2. **Start Holographic Remoting**
    - Open the `Holographic Remoting Player` app. After launching the app, make sure to press the "Play" button which appears in the middle of the Player's interface.
    - Note the IP address displayed on the app.
+   <br>
+   <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/holographicremotingplayer.png" width="40%">
 
-![](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/holographicremotingplayer.png)
-<img src="[drawing.jpg](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/holographicremotingplayer.png)" alt="drawing" width="200"/>
 ## In Unity
 
 1. **Connect from Unity**
-   - In Unity, on the menu bar, select `Mixed Reality > Remoting > Holographic remoting` for play mode.
-
-   ![alt text](ReadMEfiles/MRTKRemoting.png)
-   ![alt text](ReadMEfiles/HolographicRemotingWindow.png)
+   - In Unity, select `Mixed Reality > Remoting > Holographic remoting` on the menu bar for play mode.
+   <br>
+   <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/MRTKRemoting.png" width="60%">
+   <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/HolographicRemotingWindow.png" width="40%">
+   <br>
 
    - In the `Remote Host Name` enter the IP address from your HoloLens 2.
    - In the `Video Codec` select Auto or H264.
