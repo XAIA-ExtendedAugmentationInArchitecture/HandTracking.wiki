@@ -1,8 +1,8 @@
 Welcome to the HandTracking wiki!
 
-#### [Getting Started](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Getting-Started)
+### [Getting Started](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Getting-Started)
 
-#### [Holographic Remoting with Unity and HoloLens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2)
+### [Holographic Remoting with Unity and HoloLens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2)
 
 [On Hololens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2#on-hololens-2)
 
@@ -10,7 +10,9 @@ Welcome to the HandTracking wiki!
 
 [Troubleshooting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2#troubleshooting)
 
-#### [Building for Hololens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2)
+[Additional Resources](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2)
+
+### [Building for Hololens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2)
 
 [Software Requirements](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2#software-requirements)
 
@@ -18,6 +20,6 @@ Welcome to the HandTracking wiki!
 
 [Additional Resources](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2#additional-resources)
 
-#### [Troubleshooting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting)
+### [Troubleshooting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting)
 
 [How to fix a missing prefab?](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2#additional-resources)
