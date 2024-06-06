@@ -1,0 +1,1 @@
+A guide on how to start drawing using with HoloLens 2 and the HandTracking application.
