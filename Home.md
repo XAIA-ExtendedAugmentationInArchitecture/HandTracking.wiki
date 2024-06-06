@@ -1,5 +1,7 @@
 Welcome to the HandTracking wiki!
 
+#### [Getting Started](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Getting-Started)
+
 #### [Holographic Remoting with Unity and HoloLens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2)
 
 [On Hololens 2](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2#on-hololens-2)
