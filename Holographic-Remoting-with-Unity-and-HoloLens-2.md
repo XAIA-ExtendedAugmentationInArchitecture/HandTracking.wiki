@@ -33,7 +33,7 @@ This guide provides step-by-step instructions on how to set up and use Holograph
    - Your Unity scene should now stream to your HoloLens 2 device in real-time.
 
 ### Testing 
-   - Print this [QR code](ReadMEfiles/qr_code.pdf). We recommend using the small size.
+   - Print this [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/qr_code.pdf). We recommend using the small size.
 
 ## Troubleshooting
 
