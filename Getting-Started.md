@@ -3,7 +3,9 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 ## How to start the app?
 
 1. Wear and turn on Hololens
-2. If the app is built and deployed on the Hololens, you will find it in the 'All apps" section'. Otherwise, you can connect with a working Unity file through the [Holographic Remoting] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
+2. If the app is built and deployed on the Hololens, you will find it in the 'All apps' section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
+
+3.
 
 ## How to localize your working enviroment?
 
@@ -33,9 +35,10 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Send%20to%20Unity/5.SendviaMQTT.png" width="80%">
 
-** For dense meshes there will be a bit of time until the hololens user receives them
+9. The Hololens user will get notified for the new geometry. Then they can decide if they want to accept of reject it.
+** For dense meshes there will be a bit of time until the hololens user receives the new geometries
 
-
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/2.GeometryIsReceived.png" width="80%">
 
 ## How to draw?
 
@@ -44,6 +47,11 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 
 
 ## How to send a drawing to Rhino?
+
+On Unity:
+
+
+On Grasshopper:
 
 1. Make Sure you have selected the correct Team ( the same as the Hololens user) 
 2. Reset the connection ( once when you open the file for the first time / or when you are not received the drawings) 
