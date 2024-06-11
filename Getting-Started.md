@@ -19,14 +19,14 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
  
 This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/qr_code.pdf) represents the origin of your working space. We recommend using the small size. Print it and place it in your space.
 
-5. Move close to the QR code Marker that represents the origin of your working space.
+1. Move close to the QR code Marker that represents the origin of your working space.
 
-6. Access the localization button from the Hand Menu
+2. Access the localization button from the Hand Menu
 ** If your palm is not fully open the hand menu will not appear
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Main%20Menu.png" width="80%">
 
-7. The 3 Axis will appear on the upper left corner of the QR code marker. Stay Still until they disappear (Repeat steps 5-7 in case whevever the overlay looks shifted
+3. The 3 Axis will appear on the upper left corner of the QR code marker. Stay Still until they disappear (Repeat steps 5-7 in case whevever the overlay looks shifted
 
 ## How to upload meshes to the app?
 
