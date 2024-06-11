@@ -3,7 +3,7 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 ## How to start the app?
 
 1. Wear and turn on Hololens
-2. If the app is build and deployed on the Hololens, you will find it in the "All apps" section. Otherwise, you can connect with a working Unity file through the Holographic Remoting.
+2. If the app is built and deployed on the Hololens, you will find it in the 'All apps" section'. Otherwise, you can connect with a working Unity file through the [Holographic Remoting] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
 
 ## How to localize your working enviroment?
 
