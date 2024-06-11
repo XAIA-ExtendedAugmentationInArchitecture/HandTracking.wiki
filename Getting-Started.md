@@ -95,7 +95,7 @@ On Grasshopper:
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/2VisualizeDrawings.png" width="80%">
 
-## MQTT COnnection is Lost.
+## MQTT Connection is Lost.
 
 If the connection with the mqtt broker is lost the following message will pop up. This connection is important for the communication between the CAD and the Application.
 
