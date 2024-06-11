@@ -61,14 +61,27 @@ This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracki
 
 ## How to draw?
 
+
+
 ## How to save a drawing?
 
+1. Access the Save button from the Hand Menu. It will save the visualized drawing on the Hololens.
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Main%20Menu.png" width="80%">
 
 
 ## How to send a drawing to Rhino?
 
+
 On Unity:
 
+1. Access the Send button from the Hand Menu.
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Main%20Menu.png" width="80%">
+
+2. Approve the sending of the written drawing to your Team
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/SendToRhino.png" width="80%">
 
 On Grasshopper:
 
