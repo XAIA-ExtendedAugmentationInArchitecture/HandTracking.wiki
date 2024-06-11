@@ -31,6 +31,9 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Send%20to%20Unity/5.SendviaMQTT.png" width="80%">
 
+** For dense meshes there will be a bit of time until the hololens user receives them
+
+
 
 ## How to draw?
 
