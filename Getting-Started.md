@@ -3,7 +3,7 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 ## How to start the app?
 
 1. Wear and turn on Hololens
-2. If the app is built and deployed on the Hololens, you will find it in the 'All apps' section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
+2. If the app is built and deployed on the Hololens, you will find it in the 'All apps' section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
 
 3. Pick Your team
 
@@ -17,7 +17,7 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 ## How to localize your working enviroment?
 
  
-This [QR code] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/qr_code.pdf) represents the origin of your working space. We recommend using the small size. Print it and place it in your space.
+This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/qr_code.pdf) represents the origin of your working space. We recommend using the small size. Print it and place it in your space.
 
 5. Move close to the QR code Marker that represents the origin of your working space.
 
