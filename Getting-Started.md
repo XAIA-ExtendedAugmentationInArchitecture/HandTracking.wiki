@@ -2,10 +2,12 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 
 ## How to start the app?
 
-## How to calibrate?
+1. Wear and turn on Hololens
+2. If the app is build and deployed on the Hololens, you will find it in the "All apps" section. Otherwise, you can connect with a working Unity file through the Holographic Remoting.
+
+## How to localize your working enviroment?
 
 ## How to upload meshes to the app?
-
 
 1. Place the geometries in relation to the QR marker 
 2. Avoid the Table Menu Area
