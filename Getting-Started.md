@@ -39,5 +39,20 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 
 ## How to save a drawing?
 
+
+
 ## How to send a drawing to Rhino?
+
+1. Make Sure you have selected the correct Team ( the same as the Hololens user) 
+2. Reset the connection ( once when you open the file for the first time / or when you are not received the drawings) 
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/1.ReceiveDrawings.png" width="80%">
+
+3. Everytime you are receiving a new message (a) the new drawing, along with the geometries in their place will appear (b).
+4. Internalize the lines and the geometries (c) if you want to save the drawing on GH
+
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/2VisualizeDrawings.png" width="80%">
+
+
 
