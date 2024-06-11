@@ -93,8 +93,13 @@ On Grasshopper:
 3. Everytime you are receiving a new message (a) the new drawing, along with the geometries in their place will appear (b).
 4. Internalize the lines and the geometries (c) if you want to save the drawing on GH
 
-
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/2VisualizeDrawings.png" width="80%">
+
+## MQTT COnnection is Lost.
+
+If the connection with the mqtt broker is lost the following message will pop up. This connection is important for the communication between the CAD and the Application.
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/mqttConnection.png" width="80%">
 
 
 
