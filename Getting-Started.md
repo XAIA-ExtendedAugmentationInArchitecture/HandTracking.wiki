@@ -5,9 +5,28 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 1. Wear and turn on Hololens
 2. If the app is built and deployed on the Hololens, you will find it in the 'All apps' section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
 
-3.
+3. Pick Your team
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/0.PickYourTeam.png" width="80%">
+
+4. Read and accept the Starting Information
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/1.StartInfo.png" width="80%">
+
 
 ## How to localize your working enviroment?
+
+ 
+This [QR code] (https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/qr_code.pdf) represents the origin of your working space. We recommend using the small size. Print it and place it in your space.
+
+5. Move close to the QR code Marker that represents the origin of your working space.
+
+6. Access the localization button from the Hand Menu
+** If your palm is not fully open the hand menu will not appear
+
+<img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Main%20Menu.png" width="80%">
+
+7. The 3 Axis will appear on the upper left corner of the QR code marker. Stay Still until they disappear (Repeat steps 5-7 in case whevever the overlay looks shifted
 
 ## How to upload meshes to the app?
 
