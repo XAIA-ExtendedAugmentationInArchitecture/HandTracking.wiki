@@ -3,13 +3,13 @@ A guide on how to start drawing using with HoloLens 2 and the HandTracking appli
 ## How to start the app?
 
 1. Wear and turn on Hololens
-2. If the app is built and deployed on the Hololens, you will find it in the 'All apps' section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
+2. If the app is built and deployed on the Hololens, you will find it in the `All apps` section. Otherwise, you can connect with a working Unity file through the [Holographic Remoting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Holographic-Remoting-with-Unity-and-HoloLens-2).
 
 3. Pick Your team
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/0.PickYourTeam.png" width="80%">
 
-4. Read and accept the Starting Information
+4. Read and `accept` the Starting Information
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/1.StartInfo.png" width="80%">
 
@@ -21,12 +21,12 @@ This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracki
 
 1. Move close to the QR code Marker that represents the origin of your working space.
 
-2. Access the localization button from the Hand Menu
+2. Access the `localize via QR code` button from the Hand Menu
 ** If your palm is not fully open the hand menu will not appear
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Main%20Menu.png" width="80%">
 
-3. The 3 Axis will appear on the upper left corner of the QR code marker. Stay Still until they disappear (Repeat steps 5-7 in case whevever the overlay looks shifted
+3. The 3 Axis will appear on the upper left corner of the QR code marker. Stay Still until they disappear (Repeat steps 1-3 whevever the overlay looks off
 
 ## How to upload meshes to the app?
 
