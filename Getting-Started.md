@@ -45,7 +45,7 @@ This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracki
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Send%20to%20Unity/3.SelectGeometry.gif" width="80%">
 
-6. Make Sure you have selected the correct Team ( the same as the Hololens user) 
+6. Make Sure you have selected the correct Team (the same as the Hololens user) 
 
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Send%20to%20Unity/4.PickYourTeam.gif" width="80%">
 
@@ -55,6 +55,7 @@ This [QR code](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracki
 <img src="https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/blob/Far_Interaction_Drawing/ReadMEfiles/WIKIlinks/Send%20to%20Unity/5.SendviaMQTT.png" width="80%">
 
 9. The Hololens user will get notified for the new geometry. Then they can decide if they want to accept of reject it.
+
  If not please refer to : [TroubleShooting](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting#mqtt-communication-doesnt-work)
 
 ** For dense meshes there will be a bit of time until the hololens user receives the new geometries
