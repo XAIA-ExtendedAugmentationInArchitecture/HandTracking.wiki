@@ -30,4 +30,5 @@ Guide on how to solve potential issues.
 4. **When you send a message from Rhino to Unity and vice versa, this message should appear in the Messages section""
    If it doesn't appear you should `disable the firewall` of the device that sends the message.
 
+![SendReceiveHivemq_reduced](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/assets/113041357/1043efe4-176c-4e30-a114-35fd139aff7b)
 
