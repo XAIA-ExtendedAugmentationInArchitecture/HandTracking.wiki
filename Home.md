@@ -24,4 +24,4 @@ Welcome to the HandTracking wiki!
 
 [How to fix a missing prefab?](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Building-for-Hololens-2#additional-resources)
 
-[Mqtt Communication doesn't work?](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting)
+[Mqtt Communication doesn't work?](https://github.com/HUMA-LabforAdvancedTechnologyinArch/HandTracking/wiki/Troubleshooting#mqtt-communication-doesnt-work)
